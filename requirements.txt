@@ -1,0 +1,13 @@
+streamlit>=1.40
+tensorflow-cpu==2.18.0
+numpy<2.1
+pillow
+pandas
+requests
+scikit-learn
+scipy
+joblib
+langchain==1.5.2
+langgraph==1.2.25
+langchain-core==1.9.2
+langchain-google-genai==4.5.4

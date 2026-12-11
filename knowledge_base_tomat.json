@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "title": "Knowledge Base RAG Penyakit Daun Tomat",
+    "author": "Kafi — RAG CELERATES",
+    "language": "id",
+    "last_reviewed": "2026-12-07",
+    "data_scope": "PlantVillage 10 kelas tomat",
+    "note": "Ringkasan berbahasa Indonesia dari laman rujukan; bukan kutipan panjang dan bukan panduan dosis pestisida."
+  },
+  "records": [
+    {
+      "class_id": "Tomato___Bacterial_spot",
+      "name": "Bercak bakteri tomat",
+      "type": "Bakteri (Xanthomonas spp.)",
+      "aliases": [
+        "bacterial spot",
+        "bercak bakteri",
+        "xanthomonas",
+        "bakteri tomat"
+      ],
+      "source_title": "UC IPM — Bacterial Spot (Tomato)",
+      "source_url": "https://ipm.ucanr.edu/agriculture/tomato/bacterial-spot/",
+      "gejala": "Bercak kecil tampak basah pada daun, kemudian berubah cokelat tua atau hitam; pada buah muda dapat muncul bercak yang menjadi berkerak. Tidak khas membentuk cincin konsentris seperti hawar awal.",
+      "penyebab": "Infeksi bakteri Xanthomonas spp.; bibit atau benih terinfeksi dan percikan hujan atau irigasi dapat menyebarkan patogen. Kondisi lembap mendukung infeksi.",
+      "pencegahan": "Gunakan benih dan bibit sehat, kurangi percikan air ke daun, hindari penyiraman dari atas, bersihkan sisa tanaman, dan lakukan rotasi dengan tanaman bukan inang.",
+      "penanganan": "Periksa sebaran gejala dan pisahkan bibit yang jelas sakit. Perbaiki sanitasi serta sistem penyiraman. Produk berbahan tembaga dapat bersifat protektif sebagian, tetapi pemakaiannya hanya mengikuti label dan izin setempat; bukan penyembuh jaringan yang sudah sakit."
+    },
+    {
+      "class_id": "Tomato___Early_blight",
+      "name": "Hawar daun awal (early blight)",
+      "type": "Jamur Alternaria spp.",
+      "aliases": [
+        "early blight",
+        "hawar daun awal",
+        "hawar awal",
+        "alternaria",
+        "bercak alternaria"
+      ],
+      "source_title": "UC IPM — Early Blight on Tomatoes",
+      "source_url": "https://ipm.ucanr.edu/home-and-landscape/early-blight-on-tomatoes/",
+      "gejala": "Bercak cokelat atau hitam pada daun tua, sering berbentuk lingkaran konsentris seperti target; daerah sekeliling bercak dapat menguning. Bisa muncul pada batang dan buah.",
+      "penyebab": "Penyakit disebabkan jamur Alternaria, dengan spora terbawa angin serta infeksi dipermudah oleh daun yang lama basah dan kelembapan tinggi.",
+      "pencegahan": "Hindari penyiraman dari atas, beri jarak agar sirkulasi udara baik, lakukan rotasi tanam, dan kelola residu tanaman yang bergejala.",
+      "penanganan": "Pantau daun bawah, keluarkan daun yang sangat bergejala tanpa memangkas tanaman berlebihan, dan kurangi kelembapan daun. Fungisida hanya dipertimbangkan sesuai label produk terdaftar dan arahan penyuluh; jangan mengandalkan penyemprotan sebagai satu-satunya tindakan."
+    },
+    {
+      "class_id": "Tomato___Late_blight",
+      "name": "Busuk daun/hawar daun lambat (late blight)",
+      "type": "Oomycete Phytophthora infestans",
+      "aliases": [
+        "late blight",
+        "hawar daun lambat",
+        "busuk daun",
+        "phytophthora infestans",
+        "hawar lambat"
+      ],
+      "source_title": "UC IPM — Late Blight (Tomato)",
+      "source_url": "https://ipm.ucanr.edu/agriculture/tomato/late-blight/",
+      "gejala": "Bercak tak beraturan berwarna hijau gelap atau seperti basah yang cepat meluas menjadi cokelat; pada kondisi lembap dapat muncul pertumbuhan putih di bawah daun dan busuk buah.",
+      "penyebab": "Phytophthora infestans, organisme mirip jamur (oomycete), menyebar lewat spora yang mudah terbawa angin dan berkembang cepat saat cuaca lembap serta relatif sejuk.",
+      "pencegahan": "Periksa bibit sebelum tanam, gunakan varietas tahan bila tersedia, hindari sprinkler atau penyiraman dari atas, serta singkirkan tanaman tomat/kentang relawan yang sakit.",
+      "penanganan": "Karena bisa menyebar cepat, segera isolasi lokasi bergejala, kurangi daun basah, dan konsultasikan pemeriksaan ke penyuluh/ahli pertanian. Bila diperlukan, tindakan fungisida protektif hanya sesuai label terdaftar lokal; foto saja belum cukup untuk memastikan diagnosis."
+    },
+    {
+      "class_id": "Tomato___Leaf_Mold",
+      "name": "Kapang daun tomat (leaf mold)",
+      "type": "Jamur Passalora fulva (Fulvia fulva)",
+      "aliases": [
+        "leaf mold",
+        "kapang daun",
+        "jamur daun tomat",
+        "passalora fulva",
+        "fulvia fulva"
+      ],
+      "source_title": "UMN Extension — Tomato leaf mold",
+      "source_url": "https://extension.umn.edu/agriculture/specialty-crops/vegetable-farming/disease-management/tomato-leaf-mold",
+      "gejala": "Bercak kekuningan pada permukaan atas daun, sementara sisi bawah dapat menunjukkan lapisan jamur berwarna zaitun hingga abu-abu. Daun lama-kelamaan mengering.",
+      "penyebab": "Infeksi jamur Passalora fulva/Fulvia fulva yang sangat didukung kelembapan tinggi, khususnya pada pertanaman tertutup atau rumah kaca.",
+      "pencegahan": "Tingkatkan ventilasi dan jarak tanam, cegah kelembapan berkepanjangan pada daun, hindari siraman membasahi tajuk, dan gunakan varietas tahan jika tersedia.",
+      "penanganan": "Kurangi kelembapan udara, perbaiki aliran udara, serta keluarkan sisa daun sangat terinfeksi dengan sanitasi yang benar. Mintalah arahan setempat bila serangan berat; fungisida harus sesuai izin dan label lokal."
+    },
+    {
+      "class_id": "Tomato___Septoria_leaf_spot",
+      "name": "Bercak daun Septoria",
+      "type": "Jamur Septoria lycopersici",
+      "aliases": [
+        "septoria leaf spot",
+        "septoria",
+        "bercak daun septoria",
+        "bercak septoria"
+      ],
+      "source_title": "UMN Extension — Tomato leaf spot diseases",
+      "source_url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/yard-and-garden-problems/tomato-leaf-spot-diseases",
+      "gejala": "Banyak bercak kecil bundar pada daun, sering bermula dari daun bagian bawah; bercak cenderung berpusat pucat atau abu-abu dengan tepi lebih gelap. Daun dapat menguning dan rontok.",
+      "penyebab": "Jamur Septoria lycopersici menyebar melalui percikan air dan sisa tanaman sakit; kelembapan permukaan daun membantu infeksi.",
+      "pencegahan": "Jaga daun tetap kering dengan menyiram pangkal tanaman, gunakan mulsa dan jarak tanam sesuai, bersihkan residu tanaman, serta lakukan rotasi tanaman.",
+      "penanganan": "Buang daun dengan bercak berat saat kondisi kering, sanitasi alat, tingkatkan sirkulasi udara, dan hindari pemindahan tanah yang memercik ke daun. Jika perlu pengendalian kimia, ikuti rekomendasi penyuluh serta label resmi."
+    },
+    {
+      "class_id": "Tomato___Spider_mites_Two-spotted_spider_mite",
+      "name": "Tungau laba-laba dua bintik (spider mites)",
+      "type": "Hama tungau Tetranychus urticae",
+      "aliases": [
+        "spider mites",
+        "spider mite",
+        "tungau laba laba",
+        "tungau laba-laba",
+        "tungau dua bintik",
+        "tetranychus urticae",
+        "kutu tungau"
+      ],
+      "source_title": "UC IPM — Spider Mites",
+      "source_url": "https://ipm.ucanr.edu/home-and-landscape/spider-mites/",
+      "gejala": "Bercak titik-titik terang atau kekuningan (stippling), daun menjadi kusam atau kecokelatan; ada kemungkinan jaring halus dan tungau kecil pada bagian bawah daun.",
+      "penyebab": "Kerusakan akibat aktivitas makan tungau, bukan penyakit jamur. Kondisi panas-kering, debu, dan berkurangnya musuh alami dapat memperparah populasi.",
+      "pencegahan": "Periksa bagian bawah daun secara berkala, kurangi debu dan stres air, pelihara musuh alami, serta hindari penggunaan insektisida spektrum luas yang membunuh predator tungau.",
+      "penanganan": "Pastikan ada tungau hidup dengan kaca pembesar atau menggoyang daun di atas kertas putih. Untuk serangan lokal, semprotan air terarah atau sabun/minyak hortikultura yang memang berlabel untuk tanaman pangan dapat dipertimbangkan; perhatikan label, kondisi daun, dan predator alami."
+    },
+    {
+      "class_id": "Tomato___Target_Spot",
+      "name": "Bercak target (target spot)",
+      "type": "Jamur Corynespora cassiicola",
+      "aliases": [
+        "target spot",
+        "bercak target",
+        "corynespora",
+        "corynespora cassiicola"
+      ],
+      "source_title": "UF/IFAS Extension — Target Spot of Tomato in Florida",
+      "source_url": "https://ask.ifas.ufl.edu/publication/PP351",
+      "gejala": "Bercak kecil cokelat tua yang membesar dengan bagian tengah lebih pucat dan lingkaran gelap; kadang muncul pada buah. Gejala bisa sangat mirip early blight maupun bercak bakteri.",
+      "penyebab": "Jamur Corynespora cassiicola; infeksi didorong kelembapan tinggi, tajuk rapat, dan lamanya daun basah. Spora menyebar melalui angin dan hujan.",
+      "pencegahan": "Gunakan bibit sehat, atur jarak dan aliran udara, rotasi dengan tanaman bukan Solanaceae, kendalikan gulma, dan bersihkan sisa tanaman yang bisa menjadi sumber patogen.",
+      "penanganan": "Periksa juga bagian dalam tajuk dan buah, kurangi kelembapan dan singkirkan sumber infeksi. Karena mirip penyakit lain, konfirmasi diagnosis jika perlu; fungisida bersifat pencegahan dan penggunaannya harus sesuai label yang berlaku."
+    },
+    {
+      "class_id": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+      "name": "Virus kuning keriting daun tomat (TYLCV)",
+      "type": "Virus TYLCV, ditularkan kutu kebul Bemisia",
+      "aliases": [
+        "tomato yellow leaf curl virus",
+        "tylcv",
+        "kuning keriting",
+        "daun keriting kuning",
+        "virus keriting tomat",
+        "kutu kebul",
+        "whitefly",
+        "bemisia"
+      ],
+      "source_title": "UC IPM — Tomato Yellow Leaf Curl",
+      "source_url": "https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/",
+      "gejala": "Daun muda menggulung atau melengkung, menguning terutama di tepi, tanaman kerdil dengan ruas pendek, dan pertumbuhan serta pembentukan buah bisa terhambat.",
+      "penyebab": "Tomato yellow leaf curl virus yang terutama ditularkan kutu kebul Bemisia spp.; bibit terinfeksi juga dapat memindahkan penyakit ke lokasi baru.",
+      "pencegahan": "Gunakan bibit bebas virus dan kutu kebul, varietas toleran/tahan bila tersedia, jaring halus pada persemaian, pengendalian gulma, serta pemantauan kutu kebul.",
+      "penanganan": "Tidak ada obat yang menyembuhkan tanaman yang telah terinfeksi virus. Kurangi sumber penularan: kelola kutu kebul, isolasi tanaman mencurigakan, serta cabut tanaman sakit berdasarkan tingkat kejadian dan arahan penyuluh. Pestisida tidak menyembuhkan infeksi virus."
+    },
+    {
+      "class_id": "Tomato___Tomato_mosaic_virus",
+      "name": "Virus mosaik tomat (ToMV)",
+      "type": "Virus tobamovirus (Tomato mosaic virus)",
+      "aliases": [
+        "tomato mosaic virus",
+        "tomv",
+        "virus mosaik tomat",
+        "mosaik tomat",
+        "tobamovirus",
+        "tobacco mosaic"
+      ],
+      "source_title": "UC IPM — Tobacco Mosaic / Tomato Mosaic",
+      "source_url": "https://ipm.ucanr.edu/agriculture/tomato/tobacco-mosaic/",
+      "gejala": "Daun menunjukkan belang hijau muda-hijau tua seperti mosaik, dapat mengalami perubahan bentuk atau menyempit; gejalanya bervariasi menurut varietas dan strain virus.",
+      "penyebab": "Tomato mosaic virus (ToMV) termasuk kelompok tobamovirus dan terutama menyebar secara mekanis melalui tangan, alat, bagian tanaman, bibit atau benih terkontaminasi; bukan terutama melalui serangga.",
+      "pencegahan": "Pilih bibit dan benih sehat, sanitasi tangan serta alat saat bekerja, hindari perpindahan cairan tanaman antarindividu, dan gunakan varietas tahan bila tersedia.",
+      "penanganan": "Tidak ada pengobatan untuk menghilangkan virus dari tanaman yang sudah terinfeksi. Hindari memegang tanaman sehat setelah tanaman bergejala, perketat sanitasi, dan konsultasikan pemusnahan tanaman terinfeksi bila perlu."
+    },
+    {
+      "class_id": "Tomato___healthy",
+      "name": "Daun tomat sehat",
+      "type": "Tidak terdeteksi tanda penyakit pada label dataset",
+      "aliases": [
+        "healthy",
+        "sehat",
+        "daun sehat",
+        "tanaman sehat",
+        "perawatan tomat",
+        "pemeliharaan tomat"
+      ],
+      "source_title": "UMN Extension — Growing tomatoes in home gardens",
+      "source_url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-tomatoes",
+      "gejala": "Daun tampak hijau dan berkembang normal tanpa pola bercak, mosaik, atau gejala hama yang jelas pada foto. Label healthy hanya berarti kelas dataset, bukan jaminan bebas masalah.",
+      "penyebab": "Healthy bukan nama penyakit dan tidak memiliki patogen penyebab. Kesehatan tanaman tetap bergantung pada kualitas air, cahaya, nutrisi, dan lingkungan tumbuh.",
+      "pencegahan": "Lakukan pemeriksaan daun rutin termasuk permukaan bawah, siram di area perakaran, sediakan cahaya dan sirkulasi udara yang baik, serta gunakan bibit sehat.",
+      "penanganan": "Tidak perlu tindakan pengendalian penyakit jika tidak ada gejala. Terus pantau pertumbuhan, kondisi air dan hama, dan periksa ulang bila muncul bercak atau daun berubah warna."
+    }
+  ]
+}

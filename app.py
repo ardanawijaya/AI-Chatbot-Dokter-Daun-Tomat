@@ -70,7 +70,7 @@ TEAM_INFO = {
         "penyakit daun tomat dari foto, menelusuri pengetahuan agronomi terverifikasi, serta memantau "
         "risiko cuaca lokal secara interaktif."
     ),
-    "github_url": "",  # Isi URL repository GitHub di sini nanti jika sudah tersedia
+    "github_url": "https://github.com/ardanawijaya/AI-Chatbot-Dokter-Daun-Tomat.git",  # Isi URL repository GitHub di sini nanti jika sudah tersedia
     "anggota": [
         {
             "nama": "Rabbani Nabil Musyaffa",
@@ -81,7 +81,7 @@ TEAM_INFO = {
                 "preprocessing (resize 224×224, augmentasi, split train/val/test 70/15/15), serta EDA "
                 "(distribusi kelas, contoh gambar, dan analisis ketidakseimbangan data)."
             ),
-            "badge": "1 • Data & EDA",
+            "badge": "1. Data & EDA",
         },
         {
             "nama": "Helmalia Arnanta Eka Putri",
@@ -91,7 +91,7 @@ TEAM_INFO = {
                 "Eksperimen 3 arsitektur model (Custom CNN, MobileNetV2, EfficientNetB0) dengan/tanpa class weight, "
                 "membandingkan akurasi, F1 macro, confusion matrix, dan jumlah parameter, lalu mengekspor model terbaik."
             ),
-            "badge": "2 • Modeling CNN",
+            "badge": "2. Modeling CNN",
         },
         {
             "nama": "Muhamad Safa Al Kafi",
@@ -101,7 +101,7 @@ TEAM_INFO = {
                 "Mengumpulkan dokumen budidaya dan penyakit tomat dari sumber terpercaya, chunking, "
                 "membangun retrieval TF-IDF dan tool pencarian pengetahuan, serta menguji kualitas jawaban."
             ),
-            "badge": "3 • RAG & Knowledge Base",
+            "badge": "3. RAG & Knowledge Base",
         },
         {
             "nama": "Yuwanda Aji Pangestu",
@@ -111,7 +111,7 @@ TEAM_INFO = {
                 "Membangun AI agent LangGraph + Gemini, merangkai tool classify_disease (membungkus model CNN), "
                 "consult_knowledge, dan get_weather (Open-Meteo), serta merancang system prompt dan penanganan error."
             ),
-            "badge": "4 • Agent & Tools",
+            "badge": "4. Agent & Tools",
         },
         {
             "nama": "Dwika Wijaya Ardana",
@@ -121,7 +121,7 @@ TEAM_INFO = {
                 "Merancang UI/UX aplikasi Streamlit (unggah foto, chat, riwayat, tab data & model), "
                 "mengintegrasikan agent ke antarmuka, mengelola requirements.txt & st.secrets, serta deployment dan uji performa."
             ),
-            "badge": "5 • Streamlit & Deployment",
+            "badge": "5. Streamlit & Deployment",
         },
     ],
 }
